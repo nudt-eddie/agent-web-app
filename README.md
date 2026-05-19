@@ -473,6 +473,20 @@ lsof -i :8000
 
 确保通过 `frontend_proxy.py` 访问（不是直接打开 HTML 文件），否则跨域请求会被浏览器拦截。
 
+## 测试截图
+
+### 1. 登录页
+
+![Login Page](screenshots/01-login.png)
+
+### 2. 聊天界面
+
+![Chat Interface](screenshots/02-chat.png)
+
+### 3. 设置页
+
+![Settings Page](screenshots/03-settings.png)
+
 ---
 
 ## 扩展指南
