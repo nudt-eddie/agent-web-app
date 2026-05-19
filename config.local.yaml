@@ -1,0 +1,20 @@
+# Agent Web App — 本地覆盖配置
+# 本文件不会被提交到代码仓库（已加入 .gitignore）
+
+app:
+  host: "0.0.0.0"
+  frontend_port: 8080
+  backend_port: 8000
+
+jwt:
+  secret: "91170c256407f01f278b0252baf5304e1eea47520c86c2f549f737df4dc80c21"
+
+database:
+  url: "sqlite:///./agent_web.db"
+
+agent:
+  default_temperature: 0.7
+  default_max_tokens: 4096
+  default_model: "Minimax-m2.5"
+  default_base_url: "http://62.234.59.148:6524/v1"
+  default_api_key: "changsha-minimax"

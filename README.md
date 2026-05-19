@@ -10,6 +10,7 @@
 
 ## 目录
 
+- [Demo 展示](#demo-展示)
 - [快速开始](#快速开始)
 - [功能概览](#功能概览)
 - [系统架构](#系统架构)
@@ -21,6 +22,22 @@
 - [配置参考](#配置参考)
 - [部署指南](#部署指南)
 - [故障排查](#故障排查)
+
+---
+
+## Demo 展示
+
+### 1. 登录页
+
+![Login Page](screenshots/01-login.png)
+
+### 2. 聊天界面
+
+![Chat Interface](screenshots/02-chat.png)
+
+### 3. 设置页
+
+![Settings Page](screenshots/03-settings.png)
 
 ---
 
