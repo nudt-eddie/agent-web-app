@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "data_analysis",
+      "description": "数据分析与可视化，支持统计分析、图表生成、数据清洗等。",
+      "trigger_keywords": ["分析数据", "数据可视化", "统计", "分析", "chart", "图表", "数据分析"]
+    }
+  ]
+}

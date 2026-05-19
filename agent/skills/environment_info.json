@@ -1,0 +1,19 @@
+{
+  "skills": [
+    {
+      "name": "environment_info",
+      "description": "获取当前系统环境信息（CPU、内存、磁盘、Python 版本等）。",
+      "trigger_keywords": ["系统信息", "环境", "服务器状态", "system info", "environment"]
+    },
+    {
+      "name": "code_assistant",
+      "description": "辅助编写和调试代码，支持 Python/JavaScript/Shell。",
+      "trigger_keywords": ["写代码", "debug", "代码", "写个脚本", "code"]
+    },
+    {
+      "name": "file_operations",
+      "description": "读写、搜索、编辑本地文件。",
+      "trigger_keywords": ["读取文件", "写文件", "搜索文件", "file"]
+    }
+  ]
+}

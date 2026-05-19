@@ -1,0 +1,27 @@
+# Agent Web App — 默认配置
+# 本文件可提交到代码仓库
+# 本地覆盖请创建 config.local.yaml（已被 .gitignore 忽略）
+
+app:
+  host: "0.0.0.0"
+  frontend_port: 8080
+  backend_port: 8000
+
+jwt:
+  # 生产环境请通过环境变量 JWT_SECRET 或 config.local.yaml 设置
+  # 示例：openssl rand -hex 32
+  secret: ""
+  algorithm: "HS256"
+  token_expire_hours: 24
+
+database:
+  url: "sqlite:///./agent_web.db"
+
+agent:
+  default_temperature: 0.7
+  default_max_tokens: 4096
+  # 默认模型配置（可由用户在设置页面覆盖）
+  # 生产部署建议留空，强制用户配置
+  default_model: ""
+  default_base_url: ""
+  default_api_key: ""

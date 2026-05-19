@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "image_generator",
+      "description": "根据文字描述生成图像，支持创意绘图、插画、海报设计等。",
+      "trigger_keywords": ["画图", "生成图片", "绘图", "image", "生成图像", "画", "创作图片"]
+    }
+  ]
+}

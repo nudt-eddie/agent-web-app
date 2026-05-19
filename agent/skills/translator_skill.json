@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "translator",
+      "description": "多语言翻译工具，支持中英日韩等主流语言的互译。",
+      "trigger_keywords": ["翻译", "translate", "中英翻译", "日译中", "翻译成"]
+    }
+  ]
+}

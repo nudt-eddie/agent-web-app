@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "music_composer",
+      "description": "音乐创作助手，支持生成旋律、编曲建议、乐理知识解答。",
+      "trigger_keywords": ["作曲", "写歌", "音乐", "旋律", "music", "编曲", "和弦"]
+    }
+  ]
+}

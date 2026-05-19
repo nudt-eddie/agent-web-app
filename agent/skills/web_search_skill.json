@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "web_search",
+      "description": "搜索网页获取实时信息，支持查找新闻、百科、技术文档等网络资源。",
+      "trigger_keywords": ["搜索", "查找", "网上查", "google", "search", "最新消息", "新闻"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "video_editor",
+      "description": "视频编辑助手，支持视频剪辑、特效建议、字幕生成等。",
+      "trigger_keywords": ["剪辑视频", "视频编辑", "字幕", "特效", "video", "剪辑"]
+    }
+  ]
+}
